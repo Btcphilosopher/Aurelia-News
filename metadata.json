@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia News",
+  "description": "Sovereign Web3 news, instant micropayments, and encrypted personal news vault for the Aurelia browser ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
